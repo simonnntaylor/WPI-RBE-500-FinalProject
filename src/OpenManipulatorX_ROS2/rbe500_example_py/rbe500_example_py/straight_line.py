@@ -11,9 +11,12 @@ from sensor_msgs.msg import JointState
 from std_msgs.msg import Float64MultiArray
 
 
-EE_VELOCITY = [0.0, 10.0, 0.0]  # constant end effector velocity [vx, vy, vz] (mm/s), +y only
+# Line goes from (100, -150, 224.3) mm to (100, +150, 224.3) mm.
+# Before starting, move the arm to the start pose (IK of the start point, pitch 0.5 rad down):
+#   q_start = [-0.9828, -0.5007, -0.0812, 1.0819] rad
+EE_VELOCITY = [0.0, 20.0, 0.0]  # constant end effector velocity [vx, vy, vz] (mm/s), +y only
 SAMPLING_TIME = 0.1             # same update interval as incremental_position.py (s)
-DURATION = 10.0                 # how long to move (s) -> 10 mm/s * 10 s = 100 mm line
+DURATION = 15.0                 # how long to move (s) -> 20 mm/s * 15 s = 300 mm line
 
 # Turn a constant +y end effector velocity into joint velocities
 # and send them to the incremental position node
@@ -31,7 +34,7 @@ class StraightLine(Node):
         # delta_q goes to the incremental position node
         self.publisher = self.create_publisher(Float64MultiArray, 'joint_velocity_reference', 10)
 
-        self.start_time = self.get_clock().now()
+        self.start_time = None  # set when the first velocity request is sent
         self.timer = self.create_timer(SAMPLING_TIME, self.update)
 
     # store the latest joint angles (first 4 entries are joint1..joint4)
@@ -41,8 +44,16 @@ class StraightLine(Node):
     # every sample: ask the velocity kinematics service for q_dot at the current pose
     def update(self):
         if self.q is None:
+            self.get_logger().warn('Waiting for joint_states', throttle_duration_sec=2.0)
             return  # no joint angles yet
 
+        if not self.ik_vel_client.service_is_ready():
+            self.get_logger().warn('Waiting for ee_to_joint_velocity service (is velocity_kinematics running?)', throttle_duration_sec=2.0)
+            return
+
+        if self.start_time is None:
+            self.start_time = self.get_clock().now()
+            self.get_logger().info('Starting straight line')
         elapsed = (self.get_clock().now() - self.start_time).nanoseconds / 1e9
         if elapsed > DURATION:
             # done: send zero velocity so the incremental node holds the last position

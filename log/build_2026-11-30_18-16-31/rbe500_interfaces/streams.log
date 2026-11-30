@@ -1,0 +1,249 @@
+[0.190s] Invoking command in '/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/build/rbe500_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/src/OpenManipulatorX_ROS2/rbe500_interfaces -DCMAKE_INSTALL_PREFIX=/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces
+[0.220s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.320s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.347s] -- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.352s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.396s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.447s] -- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.740s] -- Found ament_cmake_ros: 0.12.2 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[0.820s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.910s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.912s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[1.153s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[1.186s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.202s] -- Configuring done (1.0s)
+[1.246s] -- Generating done (0.0s)
+[1.256s] -- Build files have been written to: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/build/rbe500_interfaces
+[1.262s] Invoked command in '/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/build/rbe500_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/src/OpenManipulatorX_ROS2/rbe500_interfaces -DCMAKE_INSTALL_PREFIX=/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces
+[1.263s] Invoking command in '/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/build/rbe500_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/build/rbe500_interfaces -- -j4 -l4
+[1.306s] [  1%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[1.315s] [  1%] Built target ament_cmake_python_symlink_rbe500_interfaces
+[1.316s] [  3%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[1.477s] running egg_info
+[1.492s] writing rbe500_interfaces.egg-info/PKG-INFO
+[1.492s] writing dependency_links to rbe500_interfaces.egg-info/dependency_links.txt
+[1.493s] writing top-level names to rbe500_interfaces.egg-info/top_level.txt
+[1.541s] reading manifest file 'rbe500_interfaces.egg-info/SOURCES.txt'
+[1.542s] writing manifest file 'rbe500_interfaces.egg-info/SOURCES.txt'
+[1.573s] [  3%] Built target ament_cmake_python_build_rbe500_interfaces_egg
+[1.599s] [  3%] Built target rbe500_interfaces__rs
+[1.601s] [  3%] Built target rbe500_interfaces__rosidl_generator_type_description
+[1.613s] [  5%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.621s] [  7%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.061s] [  7%] Built target rbe500_interfaces__cpp
+[2.086s] [  9%] [32mBuilding C object CMakeFiles/rbe500_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rbe500_interfaces/srv/detail/joint_to_ee_velocity__description.c.o[0m
+[2.086s] [ 10%] [32mBuilding C object CMakeFiles/rbe500_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rbe500_interfaces/srv/detail/joint_to_ee_velocity__functions.c.o[0m
+[2.091s] [ 12%] [32mBuilding C object CMakeFiles/rbe500_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rbe500_interfaces/srv/detail/joint_to_ee_velocity__type_support.c.o[0m
+[2.091s] [ 14%] [32mBuilding C object CMakeFiles/rbe500_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rbe500_interfaces/srv/detail/ee_to_joint_velocity__description.c.o[0m
+[2.185s] [ 16%] [32mBuilding C object CMakeFiles/rbe500_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rbe500_interfaces/srv/detail/ee_to_joint_velocity__functions.c.o[0m
+[2.200s] [ 18%] [32mBuilding C object CMakeFiles/rbe500_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rbe500_interfaces/srv/detail/inverse_kinematics__description.c.o[0m
+[2.202s] [ 20%] [32mBuilding C object CMakeFiles/rbe500_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rbe500_interfaces/srv/detail/ee_to_joint_velocity__type_support.c.o[0m
+[2.226s] [ 21%] [32mBuilding C object CMakeFiles/rbe500_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rbe500_interfaces/srv/detail/inverse_kinematics__functions.c.o[0m
+[2.251s] [ 23%] [32mBuilding C object CMakeFiles/rbe500_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rbe500_interfaces/srv/detail/inverse_kinematics__type_support.c.o[0m
+[2.301s] [ 25%] [32m[1mLinking C shared library librbe500_interfaces__rosidl_generator_c.so[0m
+[2.341s] [ 25%] Built target rbe500_interfaces__rosidl_generator_c
+[2.348s] [ 32%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[2.348s] [ 29%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[2.349s] [ 32%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[2.349s] [ 32%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[2.636s] [ 34%] [32mBuilding CXX object CMakeFiles/rbe500_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rbe500_interfaces/srv/joint_to_ee_velocity__type_support.cpp.o[0m
+[2.703s] [ 36%] [32mBuilding CXX object CMakeFiles/rbe500_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rbe500_interfaces/srv/detail/joint_to_ee_velocity__type_support.cpp.o[0m
+[2.848s] [ 38%] [32mBuilding CXX object CMakeFiles/rbe500_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rbe500_interfaces/srv/detail/dds_fastrtps/joint_to_ee_velocity__type_support.cpp.o[0m
+[2.932s] [ 40%] [32mBuilding CXX object CMakeFiles/rbe500_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rbe500_interfaces/srv/detail/joint_to_ee_velocity__type_support_c.cpp.o[0m
+[3.212s] [ 41%] [32mBuilding CXX object CMakeFiles/rbe500_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rbe500_interfaces/srv/ee_to_joint_velocity__type_support.cpp.o[0m
+[3.230s] [ 43%] [32mBuilding CXX object CMakeFiles/rbe500_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rbe500_interfaces/srv/detail/ee_to_joint_velocity__type_support.cpp.o[0m
+[3.543s] [ 45%] [32mBuilding CXX object CMakeFiles/rbe500_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rbe500_interfaces/srv/detail/ee_to_joint_velocity__type_support_c.cpp.o[0m
+[3.585s] [ 47%] [32mBuilding CXX object CMakeFiles/rbe500_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rbe500_interfaces/srv/inverse_kinematics__type_support.cpp.o[0m
+[3.597s] [ 49%] [32m[1mLinking CXX shared library librbe500_interfaces__rosidl_typesupport_cpp.so[0m
+[3.639s] [ 50%] [32mBuilding CXX object CMakeFiles/rbe500_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rbe500_interfaces/srv/detail/dds_fastrtps/ee_to_joint_velocity__type_support.cpp.o[0m
+[3.644s] [ 52%] [32mBuilding CXX object CMakeFiles/rbe500_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rbe500_interfaces/srv/detail/inverse_kinematics__type_support.cpp.o[0m
+[3.657s] [ 54%] [32m[1mLinking CXX shared library librbe500_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[3.663s] [ 54%] Built target rbe500_interfaces__rosidl_typesupport_cpp
+[3.669s] [ 56%] [32mBuilding CXX object CMakeFiles/rbe500_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rbe500_interfaces/srv/detail/inverse_kinematics__type_support_c.cpp.o[0m
+[3.681s] [ 58%] [32mBuilding CXX object CMakeFiles/rbe500_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rbe500_interfaces/srv/detail/dds_fastrtps/inverse_kinematics__type_support.cpp.o[0m
+[3.691s] [ 60%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[3.720s] [ 60%] Built target rbe500_interfaces__rosidl_typesupport_introspection_cpp
+[3.729s] [ 61%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[4.005s] [ 63%] [32m[1mLinking CXX shared library librbe500_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[4.053s] [ 65%] [32mBuilding CXX object CMakeFiles/rbe500_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rbe500_interfaces/srv/joint_to_ee_velocity__type_support.cpp.o[0m
+[4.058s] [ 65%] Built target rbe500_interfaces__rosidl_typesupport_fastrtps_c
+[4.063s] [ 69%] [32mBuilding C object CMakeFiles/rbe500_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rbe500_interfaces/srv/detail/ee_to_joint_velocity__type_support.c.o[0m
+[4.063s] [ 69%] [32mBuilding C object CMakeFiles/rbe500_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rbe500_interfaces/srv/detail/joint_to_ee_velocity__type_support.c.o[0m
+[4.112s] [ 70%] [32mBuilding CXX object CMakeFiles/rbe500_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rbe500_interfaces/srv/ee_to_joint_velocity__type_support.cpp.o[0m
+[4.123s] [ 72%] [32mBuilding C object CMakeFiles/rbe500_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rbe500_interfaces/srv/detail/inverse_kinematics__type_support.c.o[0m
+[4.124s] [ 74%] [32mBuilding CXX object CMakeFiles/rbe500_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rbe500_interfaces/srv/inverse_kinematics__type_support.cpp.o[0m
+[4.134s] [ 76%] [32m[1mLinking C shared library librbe500_interfaces__rosidl_typesupport_introspection_c.so[0m
+[4.162s] [ 76%] Built target rbe500_interfaces__rosidl_typesupport_introspection_c
+[4.168s] [ 78%] [32m[1mLinking CXX shared library librbe500_interfaces__rosidl_typesupport_c.so[0m
+[4.199s] [ 78%] Built target rbe500_interfaces__rosidl_typesupport_c
+[4.229s] [ 80%] [32m[1mLinking CXX shared library librbe500_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[4.286s] [ 80%] Built target rbe500_interfaces__rosidl_typesupport_fastrtps_cpp
+[4.299s] [ 80%] Built target rbe500_interfaces
+[4.312s] [ 81%] [34m[1mGenerating Python code for ROS interfaces[0m
+[4.772s] [ 81%] Built target rbe500_interfaces__py
+[4.788s] [ 85%] [32mBuilding C object CMakeFiles/rbe500_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rbe500_interfaces/srv/_joint_to_ee_velocity_s.c.o[0m
+[4.788s] [ 85%] [32mBuilding C object CMakeFiles/rbe500_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rbe500_interfaces/srv/_ee_to_joint_velocity_s.c.o[0m
+[4.788s] [ 87%] [32mBuilding C object CMakeFiles/rbe500_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rbe500_interfaces/srv/_inverse_kinematics_s.c.o[0m
+[4.979s] [ 89%] [32m[1mLinking C shared library librbe500_interfaces__rosidl_generator_py.so[0m
+[5.012s] [ 89%] Built target rbe500_interfaces__rosidl_generator_py
+[5.030s] [ 94%] [32mBuilding C object CMakeFiles/rbe500_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/rbe500_interfaces/_rbe500_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[5.030s] [ 94%] [32mBuilding C object CMakeFiles/rbe500_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/rbe500_interfaces/_rbe500_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[5.030s] [ 94%] [32mBuilding C object CMakeFiles/rbe500_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/rbe500_interfaces/_rbe500_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[5.155s] [ 98%] [32m[1mLinking C shared module rosidl_generator_py/rbe500_interfaces/rbe500_interfaces_s__rosidl_typesupport_fastrtps_c.so[0m
+[5.155s] [ 98%] [32m[1mLinking C shared module rosidl_generator_py/rbe500_interfaces/rbe500_interfaces_s__rosidl_typesupport_c.so[0m
+[5.155s] [100%] [32m[1mLinking C shared module rosidl_generator_py/rbe500_interfaces/rbe500_interfaces_s__rosidl_typesupport_introspection_c.so[0m
+[5.175s] [100%] Built target rbe500_interfaces_s__rosidl_typesupport_introspection_c
+[5.175s] [100%] Built target rbe500_interfaces_s__rosidl_typesupport_c
+[5.175s] [100%] Built target rbe500_interfaces_s__rosidl_typesupport_fastrtps_c
+[5.183s] Invoked command in '/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/build/rbe500_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/build/rbe500_interfaces -- -j4 -l4
+[5.190s] Invoking command in '/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/build/rbe500_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/build/rbe500_interfaces
+[5.195s] -- Install configuration: ""
+[5.196s] -- Execute custom install script
+[5.196s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/ament_index/resource_index/rosidl_interfaces/rbe500_interfaces
+[5.196s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/srv/JointToEEVelocity.json
+[5.202s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/srv/EEToJointVelocity.json
+[5.208s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/srv/InverseKinematics.json
+[5.208s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/msg/rosidl_generator_c__visibility_control.h
+[5.208s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/ee_to_joint_velocity__functions.h
+[5.213s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/ee_to_joint_velocity__struct.h
+[5.219s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/ee_to_joint_velocity__type_support.h
+[5.224s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/inverse_kinematics__functions.h
+[5.225s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/inverse_kinematics__struct.h
+[5.225s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/inverse_kinematics__type_support.h
+[5.225s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/joint_to_ee_velocity__functions.h
+[5.230s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/joint_to_ee_velocity__struct.h
+[5.235s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/joint_to_ee_velocity__type_support.h
+[5.242s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/ee_to_joint_velocity.h
+[5.247s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/inverse_kinematics.h
+[5.247s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/joint_to_ee_velocity.h
+[5.254s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/environment/library_path.sh
+[5.254s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/environment/library_path.dsv
+[5.254s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[5.255s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/ee_to_joint_velocity__rosidl_typesupport_fastrtps_c.h
+[5.261s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/inverse_kinematics__rosidl_typesupport_fastrtps_c.h
+[5.261s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/joint_to_ee_velocity__rosidl_typesupport_fastrtps_c.h
+[5.267s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[5.267s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/ee_to_joint_velocity__rosidl_typesupport_introspection_c.h
+[5.274s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/inverse_kinematics__rosidl_typesupport_introspection_c.h
+[5.274s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/joint_to_ee_velocity__rosidl_typesupport_introspection_c.h
+[5.280s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[5.280s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/ee_to_joint_velocity__builder.hpp
+[5.286s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/ee_to_joint_velocity__struct.hpp
+[5.291s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/ee_to_joint_velocity__traits.hpp
+[5.297s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/ee_to_joint_velocity__type_support.hpp
+[5.303s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/inverse_kinematics__builder.hpp
+[5.303s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/inverse_kinematics__struct.hpp
+[5.303s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/inverse_kinematics__traits.hpp
+[5.303s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/inverse_kinematics__type_support.hpp
+[5.303s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/joint_to_ee_velocity__builder.hpp
+[5.309s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/joint_to_ee_velocity__struct.hpp
+[5.314s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/joint_to_ee_velocity__traits.hpp
+[5.322s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/joint_to_ee_velocity__type_support.hpp
+[5.329s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/ee_to_joint_velocity.hpp
+[5.336s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/inverse_kinematics.hpp
+[5.336s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/joint_to_ee_velocity.hpp
+[5.342s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[5.342s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/ee_to_joint_velocity__rosidl_typesupport_fastrtps_cpp.hpp
+[5.347s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/inverse_kinematics__rosidl_typesupport_fastrtps_cpp.hpp
+[5.347s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/joint_to_ee_velocity__rosidl_typesupport_fastrtps_cpp.hpp
+[5.353s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/ee_to_joint_velocity__rosidl_typesupport_introspection_cpp.hpp
+[5.360s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/inverse_kinematics__rosidl_typesupport_introspection_cpp.hpp
+[5.360s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/include/rbe500_interfaces/rbe500_interfaces/srv/detail/joint_to_ee_velocity__rosidl_typesupport_introspection_cpp.hpp
+[5.366s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/environment/pythonpath.sh
+[5.366s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/environment/pythonpath.dsv
+[5.366s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces-0.0.0-py3.12.egg-info/PKG-INFO
+[5.366s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt
+[5.366s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt
+[5.366s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces-0.0.0-py3.12.egg-info/top_level.txt
+[5.366s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces/__init__.py
+[5.366s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces/_rbe500_interfaces_s.ep.rosidl_typesupport_c.c
+[5.366s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces/_rbe500_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[5.367s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces/_rbe500_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[5.367s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces/rbe500_interfaces_s__rosidl_typesupport_c.so
+[5.367s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces/rbe500_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[5.367s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces/rbe500_interfaces_s__rosidl_typesupport_introspection_c.so
+[5.367s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces/srv/__init__.py
+[5.367s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces/srv/_ee_to_joint_velocity.py
+[5.373s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces/srv/_ee_to_joint_velocity_s.c
+[5.379s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces/srv/_inverse_kinematics.py
+[5.379s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces/srv/_inverse_kinematics_s.c
+[5.379s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces/srv/_joint_to_ee_velocity.py
+[5.385s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces/srv/_joint_to_ee_velocity_s.c
+[5.390s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces/rbe500_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[5.390s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces/rbe500_interfaces_s__rosidl_typesupport_introspection_c.so
+[5.391s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces/rbe500_interfaces_s__rosidl_typesupport_c.so
+[5.391s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/rust/Cargo.toml
+[5.391s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/rust/build.rs
+[5.391s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/rust/src/lib.rs
+[5.391s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/rust/src/srv.rs
+[5.391s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/rust/src/srv/rmw.rs
+[5.391s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/srv/JointToEEVelocity.idl
+[5.397s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/srv/EEToJointVelocity.idl
+[5.403s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/srv/InverseKinematics.idl
+[5.403s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/srv/JointToEEVelocity.srv
+[5.409s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/srv/EEToJointVelocity.srv
+[5.415s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/srv/InverseKinematics.srv
+[5.415s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/ament_index/resource_index/package_run_dependencies/rbe500_interfaces
+[5.415s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/ament_index/resource_index/parent_prefix_path/rbe500_interfaces
+[5.415s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/environment/ament_prefix_path.sh
+[5.415s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/environment/ament_prefix_path.dsv
+[5.415s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/environment/path.sh
+[5.415s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/environment/path.dsv
+[5.415s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/local_setup.bash
+[5.415s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/local_setup.sh
+[5.415s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/local_setup.zsh
+[5.415s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/local_setup.dsv
+[5.415s] -- Symlinking: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/package.dsv
+[5.424s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/ament_index/resource_index/packages/rbe500_interfaces
+[5.424s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/rosidl_cmake-extras.cmake
+[5.425s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[5.425s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[5.425s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[5.425s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[5.425s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[5.425s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[5.425s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[5.425s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/rbe500_interfacesConfig.cmake
+[5.425s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/rbe500_interfacesConfig-version.cmake
+[5.425s] -- Up-to-date symlink: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/package.xml
+[5.426s] -- Installing: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/librbe500_interfaces__rosidl_generator_c.so
+[5.427s] -- Set non-toolchain portion of runtime path of "/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/librbe500_interfaces__rosidl_generator_c.so" to ""
+[5.428s] -- Installing: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/librbe500_interfaces__rosidl_typesupport_fastrtps_c.so
+[5.428s] -- Set non-toolchain portion of runtime path of "/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/librbe500_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[5.429s] -- Installing: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/librbe500_interfaces__rosidl_typesupport_introspection_c.so
+[5.429s] -- Set non-toolchain portion of runtime path of "/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/librbe500_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[5.430s] -- Installing: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/librbe500_interfaces__rosidl_typesupport_c.so
+[5.430s] -- Set non-toolchain portion of runtime path of "/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/librbe500_interfaces__rosidl_typesupport_c.so" to ""
+[5.431s] -- Installing: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/librbe500_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[5.431s] -- Set non-toolchain portion of runtime path of "/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/librbe500_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[5.432s] -- Installing: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/librbe500_interfaces__rosidl_typesupport_introspection_cpp.so
+[5.433s] -- Set non-toolchain portion of runtime path of "/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/librbe500_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[5.434s] -- Installing: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/librbe500_interfaces__rosidl_typesupport_cpp.so
+[5.434s] -- Set non-toolchain portion of runtime path of "/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/librbe500_interfaces__rosidl_typesupport_cpp.so" to ""
+[5.467s] Listing '/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces'...
+[5.467s] Compiling '/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces/__init__.py'...
+[5.467s] Listing '/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces/srv'...
+[5.467s] Compiling '/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces/srv/__init__.py'...
+[5.467s] Compiling '/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces/srv/_ee_to_joint_velocity.py'...
+[5.467s] Compiling '/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces/srv/_inverse_kinematics.py'...
+[5.467s] Compiling '/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/python3.12/site-packages/rbe500_interfaces/srv/_joint_to_ee_velocity.py'...
+[5.472s] -- Installing: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/librbe500_interfaces__rosidl_generator_py.so
+[5.473s] -- Set non-toolchain portion of runtime path of "/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/lib/librbe500_interfaces__rosidl_generator_py.so" to ""
+[5.473s] -- Up-to-date: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/export_rbe500_interfaces__rosidl_generator_cExport.cmake
+[5.473s] -- Up-to-date: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/export_rbe500_interfaces__rosidl_generator_cExport-noconfig.cmake
+[5.473s] -- Up-to-date: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/export_rbe500_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[5.473s] -- Up-to-date: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/export_rbe500_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[5.473s] -- Up-to-date: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/rbe500_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[5.474s] -- Up-to-date: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/rbe500_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[5.474s] -- Up-to-date: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/rbe500_interfaces__rosidl_typesupport_cExport.cmake
+[5.474s] -- Up-to-date: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/rbe500_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[5.474s] -- Up-to-date: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/export_rbe500_interfaces__rosidl_generator_cppExport.cmake
+[5.474s] -- Up-to-date: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/export_rbe500_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[5.474s] -- Up-to-date: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/export_rbe500_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[5.474s] -- Up-to-date: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/rbe500_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[5.474s] -- Up-to-date: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/rbe500_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[5.474s] -- Up-to-date: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/rbe500_interfaces__rosidl_typesupport_cppExport.cmake
+[5.474s] -- Up-to-date: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/rbe500_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[5.474s] -- Up-to-date: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/export_rbe500_interfaces__rosidl_generator_pyExport.cmake
+[5.474s] -- Up-to-date: /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/rbe500_interfaces/share/rbe500_interfaces/cmake/export_rbe500_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[5.476s] Invoked command in '/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/build/rbe500_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/build/rbe500_interfaces

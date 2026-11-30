@@ -1,1 +1,1 @@
-open_manipulator_msgs:rbe500_interfaces:rclpy
+open_manipulator_msgs:python3-numpy:rbe500_interfaces:rclpy:sensor_msgs:std_msgs
