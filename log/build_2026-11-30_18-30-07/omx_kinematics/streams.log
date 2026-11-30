@@ -1,0 +1,21 @@
+[0.929s] Invoking command in '/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/src/omx_kinematics': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/build/omx_kinematics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/omx_kinematics/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/omx_kinematics build --build-base /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/build/omx_kinematics/build install --record /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/build/omx_kinematics/install.log --install-scripts $base/lib/omx_kinematics --single-version-externally-managed install_data
+[1.167s] running egg_info
+[1.183s] writing ../../build/omx_kinematics/omx_kinematics.egg-info/PKG-INFO
+[1.183s] writing dependency_links to ../../build/omx_kinematics/omx_kinematics.egg-info/dependency_links.txt
+[1.184s] writing entry points to ../../build/omx_kinematics/omx_kinematics.egg-info/entry_points.txt
+[1.184s] writing requirements to ../../build/omx_kinematics/omx_kinematics.egg-info/requires.txt
+[1.184s] writing top-level names to ../../build/omx_kinematics/omx_kinematics.egg-info/top_level.txt
+[1.215s] reading manifest file '../../build/omx_kinematics/omx_kinematics.egg-info/SOURCES.txt'
+[1.215s] writing manifest file '../../build/omx_kinematics/omx_kinematics.egg-info/SOURCES.txt'
+[1.215s] running build
+[1.215s] running build_py
+[1.216s] running install
+[1.222s] running install_lib
+[1.242s] running install_data
+[1.242s] running install_egg_info
+[1.257s] removing '/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/omx_kinematics/lib/python3.12/site-packages/omx_kinematics-0.0.0-py3.12.egg-info' (and everything under it)
+[1.257s] Copying ../../build/omx_kinematics/omx_kinematics.egg-info to /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/omx_kinematics/lib/python3.12/site-packages/omx_kinematics-0.0.0-py3.12.egg-info
+[1.259s] running install_scripts
+[1.357s] Installing forward_kinematics script to /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/omx_kinematics/lib/omx_kinematics
+[1.358s] writing list of installed files to '/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/build/omx_kinematics/install.log'
+[1.395s] Invoked command in '/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/src/omx_kinematics' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/build/omx_kinematics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/simon-taylor/Documents/WPI-RBE-500-FinalProject/install/omx_kinematics/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/omx_kinematics build --build-base /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/build/omx_kinematics/build install --record /home/simon-taylor/Documents/WPI-RBE-500-FinalProject/build/omx_kinematics/install.log --install-scripts $base/lib/omx_kinematics --single-version-externally-managed install_data

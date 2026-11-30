@@ -17,7 +17,7 @@ import numpy as np
 import rclpy
 from rclpy.node import Node
 from sensor_msgs.msg import JointState
-from geometry_msgs.msg import Pose
+from geometry_msgs.msg import PoseStamped
 
 
 # ---------------------------------------------------------------------------
@@ -89,7 +89,7 @@ class ForwardKinematicsNode(Node):
             JointState, 'joint_states', self.joint_state_callback, 10)
 
         # Publish the calculated end-effector pose
-        self.publisher = self.create_publisher(Pose, 'end_effector_pose', 10)
+        self.publisher = self.create_publisher(PoseStamped, 'end_effector_pose', 10)
 
     def joint_state_callback(self, msg):
         # Look up each joint by name, since the order in the message is not guaranteed
@@ -102,7 +102,11 @@ class ForwardKinematicsNode(Node):
 
         # Fill in the Pose message: position is the last column of T,
         # orientation comes from the top-left 3x3 rotation part of T
-        pose = Pose()
+        # (stamped with the joint state time so the pose can be plotted vs. time)
+        msg_out = PoseStamped()
+        msg_out.header.stamp = msg.header.stamp
+        msg_out.header.frame_id = 'world'
+        pose = msg_out.pose
         pose.position.x = T[0][3]
         pose.position.y = T[1][3]
         pose.position.z = T[2][3]
@@ -112,7 +116,7 @@ class ForwardKinematicsNode(Node):
         pose.orientation.z = qz
         pose.orientation.w = qw
 
-        self.publisher.publish(pose)
+        self.publisher.publish(msg_out)
 
 
 def main(args=None):
