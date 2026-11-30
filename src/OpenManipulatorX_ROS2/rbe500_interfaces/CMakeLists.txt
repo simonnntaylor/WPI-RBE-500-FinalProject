@@ -7,6 +7,7 @@ find_package(rosidl_default_generators REQUIRED)
 rosidl_generate_interfaces(${PROJECT_NAME}
   "srv/JointToEEVelocity.srv"
   "srv/EEToJointVelocity.srv"
+  "srv/InverseKinematics.srv"
 )
 
 ament_package()
