@@ -27,6 +27,8 @@ setup(
             'inverse_kinematics = rbe500_example_py.inverse_kinematics:main',
             'pick_and_lift = rbe500_example_py.pick_and_lift:main',
             'straight_line = rbe500_example_py.straight_line:main',
+            'joint4_bridge = rbe500_example_py.joint4_bridge:main',
+            'pd_controller = rbe500_example_py.pd_controller:main',
         ],
     },
 )
