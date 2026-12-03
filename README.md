@@ -1,8 +1,6 @@
 # WPI-RBE-500-FinalProject
 WPI RBE 500 Final Project
 
-
-# This is John
 ## Part 2.3 – Straight-Line Motion (+y)
 
 Nodes used:
@@ -68,7 +66,7 @@ Nodes used:
 
 **Install the Dynamixel Python SDK (once per computer)**
 ```bash
-pip install dynamixel-sdk   # add --break-system-packages if Ubuntu 24.04 refuses
+python3 -m pip install dynamixel-sdk   # add --break-system-packages if Ubuntu 24.04 refuses
 ```
 
 **Build**
@@ -79,9 +77,11 @@ source install/setup.bash
 
 **Terminal 1 – motor bridge**
 ```bash
+colcon build --packages-select rbe500_interfaces rbe500_example_py
 source install/setup.bash
 ros2 run rbe500_example_py joint4_bridge --ros-args -p usb_port:=/dev/serial/by-id/usb-FTDI_USB__-__Serial_Converter_FTBEO749-if00-port0
 ```
+The USB adapter shown on this computer is `FTAKRLV8`; device IDs can differ, so check `ls -l /dev/serial/by-id/` and use the exact FTDI path listed there. If setup prints warnings about missing `local_setup.bash` files but the bridge logs `Joints 1-3 holding, joint 4 in current mode`, it has started successfully.
 
 **Terminal 2 – PD controller** (change `kp`/`kd` for each tuning run)
 ```bash
