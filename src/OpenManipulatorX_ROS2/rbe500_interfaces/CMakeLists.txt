@@ -8,6 +8,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "srv/JointToEEVelocity.srv"
   "srv/EEToJointVelocity.srv"
   "srv/InverseKinematics.srv"
+  "srv/SetJoint4Position.srv"
 )
 
 ament_package()

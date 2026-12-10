@@ -1,8 +1,6 @@
 # WPI-RBE-500-FinalProject
 WPI RBE 500 Final Project
 
-
-# This is John
 ## Part 2.3 – Straight-Line Motion (+y)
 
 Nodes used:
@@ -57,3 +55,58 @@ source install/setup.bash
 ros2 run rbe500_example_py straight_line
 ```
 Once it logs `Straight line finished`, press Ctrl+C in Terminal 5 and plot `x, y, z` against time from `straight_line.csv`. Expected result: y goes from about -150 to +150 mm while x (about 100 mm) and z (about 224 mm) stay roughly constant.
+
+## Part 3 – PD Position Controller (joint 4)
+
+Nodes used:
+- `joint4_bridge` – talks to the motors directly. Joints 1-3 are held in position mode; joint 4 is switched to current mode. Publishes joint 4 position/velocity on `/joint4_state` and applies the current (mA) it receives on `/joint4_current` (limited to ±500 mA).
+- `pd_controller` – every 10 ms computes `current = Kp * (q_desired - q) - Kd * q_dot` and publishes it. The desired position is set with the `/set_joint4_position` service. Logs `[time, reference, position, current]` on `/pd_log`.
+
+⚠️ **Do not run `open_manipulator_x_controller`**: the bridge needs the USB port to itself. Keep a hand near the gripper the first time.
+
+**Install the Dynamixel Python SDK (once per computer)**
+```bash
+python3 -m pip install dynamixel-sdk   # add --break-system-packages if Ubuntu 24.04 refuses
+```
+
+**Build**
+```bash
+colcon build --packages-select rbe500_interfaces rbe500_example_py
+source install/setup.bash
+```
+
+**Terminal 1 – motor bridge**
+```bash
+colcon build --packages-select rbe500_interfaces rbe500_example_py
+source install/setup.bash
+ros2 run rbe500_example_py joint4_bridge --ros-args -p usb_port:=/dev/serial/by-id/usb-FTDI_USB__-__Serial_Converter_FTBEO749-if00-port0
+```
+The USB adapter shown on this computer is `FTAKRLV8`; device IDs can differ, so check `ls -l /dev/serial/by-id/` and use the exact FTDI path listed there. If setup prints warnings about missing `local_setup.bash` files but the bridge logs `Joints 1-3 holding, joint 4 in current mode`, it has started successfully.
+
+**Terminal 2 – PD controller** (change `kp`/`kd` for each tuning run)
+```bash
+source install/setup.bash
+ros2 run rbe500_example_py pd_controller --ros-args -p kp:=300.0 -p kd:=0.0
+```
+When it starts, joint 4 holds its current position.
+
+**Terminal 3 – record**
+```bash
+source install/setup.bash
+ros2 topic echo /pd_log --csv > pd_kp300_kd0.csv
+```
+CSV columns: `time (s), reference (rad), position (rad), current (mA)`. Plot position and reference against time.
+
+**Terminal 4 – send a desired position (step)**
+```bash
+source install/setup.bash
+ros2 service call /set_joint4_position rbe500_interfaces/srv/SetJoint4Position "{position: 0.5}"
+```
+Wait a few seconds, then stop the recording (Ctrl+C in Terminal 3).
+
+**Tuning (do 3 runs for the report)** – restart only Terminals 2 and 3 with new gains and a new CSV name each time:
+1. Small `kp`, `kd = 0` → slow, may not reach the target.
+2. Increase `kp` until it overshoots.
+3. Increase `kp` and `kd` together → fast with little overshoot.
+
+**Stopping:** Ctrl+C the **bridge first** (it sets joint 4's current to 0; joints 1-3 keep holding), then the PD controller.
